@@ -1,0 +1,10 @@
+# Build artifacts
+Debug/
+Release/
+
+# STM32CubeIDE settings (user-specific)
+.settings/
+*.launch
+
+# Eclipse metadata
+.metadata/
